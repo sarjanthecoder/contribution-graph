@@ -15,3 +15,5 @@ Daily progress tracking.
 - **[2025-12-13]** Code review and feedback session
 - **[2025-12-13]** Optimizing build pipeline
 - **[2025-04-02]** Fixed reported bug in data processing
+- **[2025-04-02]** Cleaned up project structure
+- **[2025-12-13]** Reviewed and merged pull requests

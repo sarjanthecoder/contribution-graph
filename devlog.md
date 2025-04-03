@@ -48,3 +48,5 @@ Daily progress tracking.
 - **[2025-12-14]** Worked on algorithm optimization
 - **[2025-12-14]** Code review and feedback session
 - **[2025-04-03]** Reviewed and merged pull requests
+- **[2025-04-03]** Fixing accessibility issues
+- **[2025-12-14]** Code review and feedback session

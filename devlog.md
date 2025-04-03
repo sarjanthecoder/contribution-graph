@@ -52,3 +52,5 @@ Daily progress tracking.
 - **[2025-12-14]** Code review and feedback session
 - **[2025-04-03]** Prototyping new UI components
 - **[2025-12-15]** Prototyping new UI components
+- **[2025-04-03]** Code review and feedback session
+- **[2025-12-15]** Performance tuning and profiling

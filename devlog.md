@@ -70,3 +70,5 @@ Daily progress tracking.
 - **[2025-12-16]** Working on database migration scripts
 - **[2025-12-16]** Performance tuning and profiling
 - **[2025-04-04]** Refactored legacy code section
+- **[2025-04-04]** Fixing accessibility issues
+- **[2025-12-16]** Refactored legacy code section

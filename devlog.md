@@ -108,3 +108,5 @@ Daily progress tracking.
 - **[2025-04-05]** Prototyping new UI components
 - **[2025-12-17]** Working on database migration scripts
 - **[2025-04-05]** Updated test suite with new cases
+- **[2025-04-05]** Cleaned up project structure
+- **[2025-12-17]** Cleaned up project structure

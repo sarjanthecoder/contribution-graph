@@ -106,3 +106,5 @@ Daily progress tracking.
 - **[2025-12-16]** Prototyping new UI components
 - **[2025-12-16]** Debugging intermittent test failures
 - **[2025-04-05]** Prototyping new UI components
+- **[2025-12-17]** Working on database migration scripts
+- **[2025-04-05]** Updated test suite with new cases

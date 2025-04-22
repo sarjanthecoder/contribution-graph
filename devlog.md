@@ -847,3 +847,5 @@ ion scripts
 - **[2025-12-29]** Setting up development environment
 - **[2025-12-29]** Adding internationalization support
 - **[2025-04-22]** Debugging intermittent test failures
+- **[2025-04-22]** Adding internationalization support
+- **[2025-12-29]** Working on database migration scripts

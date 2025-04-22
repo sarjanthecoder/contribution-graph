@@ -839,3 +839,5 @@ ion scripts
 - **[2025-04-22]** Setting up development environment
 - **[2025-12-29]** Adding internationalization support
 - **[2025-04-22]** Optimizing build pipeline
+- **[2025-12-29]** Updated test suite with new cases
+- **[2025-04-22]** Updated test suite with new cases

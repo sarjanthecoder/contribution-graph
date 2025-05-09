@@ -1802,3 +1802,5 @@ ts
 - **[2025-05-09]** Reviewed and merged pull requests
 - **[2026-01-14]** Fixing accessibility issues
 - **[2025-05-09]** Adding internationalization support
+- **[2025-05-09]** Fixing accessibility issues
+- **[2026-01-14]** Fixing accessibility issues

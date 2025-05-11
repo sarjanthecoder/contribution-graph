@@ -1937,3 +1937,5 @@ ts
 - **[2026-01-19]** Setting up development environment
 - **[2026-01-19]** Added new feature module
 - **[2025-05-11]** Adding internationalization support
+- **[2025-05-11]** Refactored legacy code section
+- **[2026-01-19]** Refactored legacy code section

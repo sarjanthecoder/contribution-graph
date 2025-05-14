@@ -2116,3 +2116,5 @@ ts
 - **[2026-01-29]** Updated test suite with new cases
 - **[2026-01-29]** Added documentation for new APIs
 - **[2025-05-14]** Adding internationalization support
+- **[2025-05-14]** Fixing accessibility issues
+- **[2026-01-29]** Reviewed and merged pull requests

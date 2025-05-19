@@ -2361,3 +2361,5 @@ upport
 - **[2026-02-01]** Security audit and fixes
 - **[2026-02-01]** Security audit and fixes
 - **[2025-05-19]** Code review and feedback session
+- **[2025-05-19]** Setting up development environment
+- **[2026-02-01]** Fixing accessibility issues

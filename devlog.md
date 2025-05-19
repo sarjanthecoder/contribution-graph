@@ -2357,3 +2357,5 @@ upport
 - **[2025-05-18]** Fixed reported bug in data processing
 - **[2026-02-01]** Fixing accessibility issues
 - **[2025-05-19]** Refactored legacy code section
+- **[2025-05-19]** Refactored legacy code section
+- **[2026-02-01]** Security audit and fixes

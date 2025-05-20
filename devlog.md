@@ -2436,3 +2436,5 @@ upport
 - **[2025-05-20]** Added new feature module
 - **[2025-05-20]** Prototyping new UI components
 - **[2026-02-03]** Adding internationalization support
+- **[2025-05-20]** Cleaned up project structure
+- **[2026-02-03]** Fixed reported bug in data processing

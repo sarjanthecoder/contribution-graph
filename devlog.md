@@ -2376,3 +2376,5 @@ upport
 - **[2025-05-20]** Fixing accessibility issues
 - **[2026-02-01]** Security audit and fixes
 - **[2025-05-20]** Fixing accessibility issues
+- **[2025-05-20]** Debugging intermittent test failures
+- **[2026-02-02]** Security audit and fixes

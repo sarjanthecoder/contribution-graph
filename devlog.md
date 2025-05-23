@@ -2517,3 +2517,5 @@ upport
 - **[2025-05-23]** Fixed reported bug in data processing
 - **[2026-02-04]** Refactored legacy code section
 - **[2025-05-23]** Optimizing build pipeline
+- **[2025-05-23]** Adding internationalization support
+- **[2026-02-04]** Working on database migration scripts

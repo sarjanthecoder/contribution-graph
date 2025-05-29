@@ -2735,3 +2735,5 @@ s
 - **[2025-05-29]** Fixing accessibility issues
 - **[2026-02-09]** Debugging intermittent test failures
 
+- **[2025-05-29]** Adding internationalization support
+- **[2026-02-09]** Fixing accessibility issues

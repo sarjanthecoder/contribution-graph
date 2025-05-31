@@ -2904,3 +2904,5 @@ re
 - **[2025-05-31]** Fixed reported bug in data processing
 - **[2026-02-15]** Refactored legacy code section
 - **[2025-05-31]** Reviewed and merged pull requests
+- **[2025-05-31]** Working on database migration scripts
+- **[2026-02-15]** Fixing accessibility issues

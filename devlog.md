@@ -3267,3 +3267,5 @@ ts
 - **[2026-02-23]** Debugging intermittent test failures
 - **[2025-06-10]** Fixing accessibility issues
 - **[2026-02-23]** Fixed reported bug in data processing
+- **[2025-06-10]** Security audit and fixes
+- **[2026-02-23]** Working on database migration scripts

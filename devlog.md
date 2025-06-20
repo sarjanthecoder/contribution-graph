@@ -3749,3 +3749,5 @@ ession
 - **[2026-03-03]** Setting up development environment
 - **[2026-03-03]** Security audit and fixes
 - **[2025-06-20]** Reviewed and merged pull requests
+- **[2025-06-20]** Improved error handling across modules
+- **[2026-03-03]** Adding internationalization support

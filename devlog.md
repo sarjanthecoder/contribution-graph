@@ -3823,3 +3823,5 @@ ession
 - **[2025-06-21]** Cleaned up project structure
 - **[2025-06-21]** Adding internationalization support
 - **[2026-03-04]** Performance tuning and profiling
+- **[2026-03-04]** Cleaned up project structure
+- **[2025-06-21]** Fixing accessibility issues

@@ -4153,3 +4153,5 @@ ession
 - **[2025-06-29]** Prototyping new UI components
 - **[2025-06-29]** Fixed reported bug in data processing
 - **[2026-03-13]** Updated test suite with new cases
+- **[2025-06-30]** Security audit and fixes
+- **[2026-03-14]** Added documentation for new APIs

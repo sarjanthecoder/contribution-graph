@@ -4943,3 +4943,5 @@ zation
 - **[2026-03-27]** Reviewed and merged pull requests
 - **[2025-07-12]** Adding internationalization support
 - **[2026-03-27]** Added documentation for new APIs
+- **[2025-07-12]** Cleaned up project structure
+- **[2026-03-27]** Working on database migration scripts

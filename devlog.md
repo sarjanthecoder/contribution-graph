@@ -5231,3 +5231,5 @@ essing
 - **[2025-07-16]** Adding internationalization support
 - **[2025-07-16]** Fixing accessibility issues
 ailures
+- **[2025-07-16]** Cleaned up project structure
+- **[2026-03-31]** Fixing accessibility issues

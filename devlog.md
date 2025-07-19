@@ -5331,3 +5331,4 @@ ailures
 - **[2025-07-19]** Added documentation for new APIs
 - **[2025-07-19]** Adding internationalization support
 - **[2025-07-19]** Added documentation for new APIs
+- **[2025-07-19]** Cleaned up project structure

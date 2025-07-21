@@ -5389,3 +5389,4 @@ ailures
 - **[2025-07-21]** Adding internationalization support
 - **[2025-07-21]** Adding internationalization support
 - **[2025-07-21]** Added new feature module
+- **[2025-07-21]** Cleaned up project structure

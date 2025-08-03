@@ -5716,3 +5716,4 @@ ailures
 - **[2025-08-03]** Adding internationalization support
 - **[2025-08-03]** Adding internationalization support
 - **[2025-08-03]** Adding internationalization support
+- **[2025-08-03]** Fixing accessibility issues

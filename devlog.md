@@ -6271,3 +6271,4 @@ ailures
 - **[2025-08-28]** Reviewed and merged pull requests
 - **[2025-08-28]** Added documentation for new APIs
 - **[2025-08-28]** Security audit and fixes
+- **[2025-08-28]** Adding internationalization support

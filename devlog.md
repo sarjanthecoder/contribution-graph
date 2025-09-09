@@ -6520,3 +6520,4 @@ ailures
 - **[2025-09-09]** Added documentation for new APIs
 - **[2025-09-09]** Added documentation for new APIs
 - **[2025-09-09]** Security audit and fixes
+- **[2025-09-09]** Refactored legacy code section

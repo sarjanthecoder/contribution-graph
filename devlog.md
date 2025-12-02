@@ -8604,3 +8604,4 @@ ailures
 - **[2025-12-01]** Reviewed and merged pull requests
 - **[2025-12-01]** Reviewed and merged pull requests
 - **[2025-12-02]** Security audit and fixes
+- **[2025-12-02]** Added documentation for new APIs

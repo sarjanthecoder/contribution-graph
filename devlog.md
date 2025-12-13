@@ -11,3 +11,5 @@ Daily progress tracking.
 - **[2025-12-13]** Fixing accessibility issues
 - **[2025-12-13]** Setting up development environment
 - **[2025-04-02]** Code review and feedback session
+- **[2025-04-02]** Worked on algorithm optimization
+- **[2025-12-13]** Code review and feedback session

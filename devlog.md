@@ -9,3 +9,5 @@ Daily progress tracking.
 - **[2025-04-02]** Updated test suite with new cases
 - **[2025-04-02]** Prototyping new UI components
 - **[2025-12-13]** Fixing accessibility issues
+- **[2025-12-13]** Setting up development environment
+- **[2025-04-02]** Code review and feedback session

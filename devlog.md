@@ -25,3 +25,5 @@ Daily progress tracking.
 - **[2025-04-02]** Setting up development environment
 - **[2025-04-02]** Adding internationalization support
 - **[2025-12-14]** Fixed reported bug in data processing
+- **[2025-12-14]** Updated test suite with new cases
+- **[2025-04-02]** Prototyping new UI components

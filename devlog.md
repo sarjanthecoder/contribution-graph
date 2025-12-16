@@ -100,3 +100,5 @@ Daily progress tracking.
 - **[2025-04-05]** Reviewed and merged pull requests
 - **[2025-04-05]** Adding internationalization support
 - **[2025-12-16]** Performance tuning and profiling
+- **[2025-12-16]** Working on database migration scripts
+- **[2025-04-05]** Fixing accessibility issues

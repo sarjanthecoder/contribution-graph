@@ -259,3 +259,5 @@ Daily progress tracking.
 - **[2025-04-08]** Security audit and fixes
 - **[2025-12-19]** Added documentation for new APIs
 - **[2025-04-09]** Cleaned up project structure
+- **[2025-12-19]** Cleaned up project structure
+- **[2025-04-09]** Improved error handling across modules

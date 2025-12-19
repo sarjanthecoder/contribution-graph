@@ -273,3 +273,5 @@ Daily progress tracking.
 - **[2025-04-09]** Debugging intermittent test failures
 - **[2025-04-09]** Fixing accessibility issues
 - **[2025-12-19]** Prototyping new UI components
+- **[2025-12-19]** Cleaned up project structure
+- **[2025-04-09]** Adding internationalization support

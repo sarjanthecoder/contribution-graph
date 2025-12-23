@@ -548,3 +548,5 @@ Daily progress tracking.
 - **[2025-04-12]** Adding internationalization support
 - **[2025-04-12]** Added new feature module
 - **[2025-12-23]** Cleaned up project structure
+- **[2025-12-23]** Fixing accessibility issues
+- **[2025-04-12]** Setting up development environment

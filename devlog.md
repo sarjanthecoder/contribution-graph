@@ -536,3 +536,5 @@ Daily progress tracking.
 - **[2025-12-23]** Added documentation for new APIs
 - **[2025-04-12]** Added documentation for new APIs
 - **[2025-12-23]** Optimizing build pipeline
+- **[2025-12-23]** Adding internationalization support
+- **[2025-04-12]** Security audit and fixes

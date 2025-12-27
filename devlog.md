@@ -9285,3 +9285,4 @@ ailures
 - **[2025-12-27]** Performance tuning and profiling
 - **[2025-12-27]** Performance tuning and profiling
 - **[2025-12-27]** Fixed reported bug in data processing
+- **[2025-12-27]** Added documentation for new APIs

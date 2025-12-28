@@ -726,3 +726,5 @@ ion scripts
 - **[2025-04-18]** Reviewed and merged pull requests
 - **[2025-12-28]** Optimizing build pipeline
 - **[2025-04-18]** Added new feature module
+- **[2025-04-18]** Cleaned up project structure
+- **[2025-12-28]** Fixing accessibility issues

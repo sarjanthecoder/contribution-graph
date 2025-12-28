@@ -730,3 +730,5 @@ ion scripts
 - **[2025-12-28]** Fixing accessibility issues
 - **[2025-04-18]** Fixed reported bug in data processing
 - **[2025-12-28]** Security audit and fixes
+- **[2025-12-28]** Security audit and fixes
+- **[2025-04-18]** Prototyping new UI components

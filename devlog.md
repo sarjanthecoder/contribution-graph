@@ -990,3 +990,5 @@ cessing
 - **[2025-04-25]** Fixed reported bug in data processing
 - **[2025-04-25]** Prototyping new UI components
 - **[2025-12-31]** Optimizing build pipeline
+- **[2025-12-31]** Working on database migration scripts
+- **[2025-04-25]** Adding internationalization support

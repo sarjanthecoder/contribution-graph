@@ -1441,3 +1441,5 @@ cessing
 - **[2025-05-02]** Adding internationalization support
 - **[2025-05-02]** Updated test suite with new cases
 - **[2026-01-07]** Adding internationalization support
+- **[2026-01-07]** Security audit and fixes
+- **[2025-05-02]** Refactored legacy code section

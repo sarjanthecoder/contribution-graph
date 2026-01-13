@@ -1739,3 +1739,5 @@ lures
 - **[2026-01-13]** Cleaned up project structure
 - **[2025-05-08]** Adding internationalization support
 - **[2026-01-13]** Fixed reported bug in data processing
+- **[2026-01-13]** Cleaned up project structure
+- **[2025-05-08]** Added documentation for new APIs

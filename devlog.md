@@ -1756,3 +1756,5 @@ lures
 - **[2025-05-08]** Adding internationalization support
 - **[2025-05-08]** Optimizing build pipeline
 ts
+- **[2026-01-13]** Working on database migration scripts
+- **[2025-05-08]** Optimizing build pipeline

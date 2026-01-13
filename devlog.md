@@ -1728,3 +1728,5 @@ lures
 - **[2025-05-08]** Setting up development environment
 - **[2025-05-08]** Debugging intermittent test failures
 - **[2026-01-13]** Code review and feedback session
+- **[2026-01-13]** Cleaned up project structure
+- **[2025-05-08]** Working on database migration scripts

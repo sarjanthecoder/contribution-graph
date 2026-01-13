@@ -1659,3 +1659,5 @@ lures
 - **[2026-01-12]** Optimizing build pipeline
 - **[2026-01-13]** Fixed reported bug in data processing
 - **[2025-05-05]** Adding internationalization support
+- **[2026-01-13]** Adding internationalization support
+- **[2025-05-06]** Fixed reported bug in data processing

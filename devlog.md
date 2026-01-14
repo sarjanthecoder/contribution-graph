@@ -1804,3 +1804,5 @@ ts
 - **[2025-05-09]** Adding internationalization support
 - **[2025-05-09]** Fixing accessibility issues
 - **[2026-01-14]** Fixing accessibility issues
+- **[2026-01-14]** Performance tuning and profiling
+- **[2025-05-09]** Setting up development environment

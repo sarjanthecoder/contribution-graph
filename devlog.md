@@ -1800,3 +1800,5 @@ ts
 - **[2026-01-14]** Security audit and fixes
 - **[2026-01-14]** Added documentation for new APIs
 - **[2025-05-09]** Reviewed and merged pull requests
+- **[2026-01-14]** Fixing accessibility issues
+- **[2025-05-09]** Adding internationalization support

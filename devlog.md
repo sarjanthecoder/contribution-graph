@@ -1822,3 +1822,5 @@ ts
 - **[2026-01-14]** Improved error handling across modules
 - **[2026-01-14]** Improved error handling across modules
 - **[2025-05-10]** Cleaned up project structure
+- **[2025-05-10]** Adding internationalization support
+- **[2026-01-14]** Security audit and fixes

@@ -1891,3 +1891,5 @@ ts
 - **[2026-01-18]** Debugging intermittent test failures
 - **[2026-01-18]** Performance tuning and profiling
 - **[2025-05-11]** Performance tuning and profiling
+- **[2026-01-18]** Setting up development environment
+- **[2025-05-11]** Setting up development environment

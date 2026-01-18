@@ -1895,3 +1895,5 @@ ts
 - **[2025-05-11]** Setting up development environment
 - **[2025-05-11]** Fixed reported bug in data processing
 - **[2026-01-18]** Updated test suite with new cases
+- **[2026-01-18]** Updated test suite with new cases
+- **[2025-05-11]** Added documentation for new APIs

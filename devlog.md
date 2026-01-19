@@ -1951,3 +1951,5 @@ ts
 - **[2025-05-11]** Added documentation for new APIs
 - **[2025-05-11]** Security audit and fixes
 - **[2026-01-19]** Improved error handling across modules
+- **[2026-01-19]** Adding internationalization support
+- **[2025-05-12]** Added documentation for new APIs

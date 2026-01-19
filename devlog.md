@@ -1939,3 +1939,5 @@ ts
 - **[2025-05-11]** Adding internationalization support
 - **[2025-05-11]** Refactored legacy code section
 - **[2026-01-19]** Refactored legacy code section
+- **[2026-01-19]** Optimizing build pipeline
+- **[2025-05-11]** Optimizing build pipeline

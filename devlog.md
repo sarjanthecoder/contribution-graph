@@ -2327,3 +2327,5 @@ upport
 - **[2025-05-16]** Added documentation for new APIs
 - **[2025-05-16]** Cleaned up project structure
 - **[2026-02-01]** Refactored legacy code section
+- **[2026-02-01]** Added documentation for new APIs
+- **[2025-05-17]** Added documentation for new APIs

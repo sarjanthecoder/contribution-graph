@@ -10210,3 +10210,4 @@ ailures
 - **[2026-02-02]** Adding internationalization support
 - **[2026-02-02]** Added documentation for new APIs
 - **[2026-02-02]** Added documentation for new APIs
+- **[2026-02-02]** Fixing accessibility issues

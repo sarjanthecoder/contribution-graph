@@ -2456,3 +2456,5 @@ upport
 - **[2025-05-21]** Performance tuning and profiling
 - **[2025-05-21]** Performance tuning and profiling
 - **[2026-02-03]** Fixing accessibility issues
+- **[2026-02-03]** Fixing accessibility issues
+- **[2025-05-21]** Working on database migration scripts

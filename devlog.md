@@ -2491,3 +2491,5 @@ upport
 - **[2025-05-21]** Reviewed and merged pull requests
 - **[2025-05-22]** Reviewed and merged pull requests
 - **[2026-02-04]** Setting up development environment
+- **[2026-02-04]** Performance tuning and profiling
+- **[2025-05-22]** Working on database migration scripts

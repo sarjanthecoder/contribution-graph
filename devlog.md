@@ -2617,3 +2617,5 @@ s
 - **[2025-05-26]** Cleaned up project structure
 - **[2025-05-26]** Debugging intermittent test failures
 - **[2026-02-05]** Fixing accessibility issues
+- **[2026-02-05]** Security audit and fixes
+- **[2025-05-26]** Improved error handling across modules

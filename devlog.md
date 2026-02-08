@@ -2651,3 +2651,5 @@ s
 - **[2025-05-29]** Added documentation for new APIs
 - **[2026-02-08]** Setting up development environment
 - **[2025-05-29]** Working on database migration scripts
+- **[2025-05-29]** Fixing accessibility issues
+- **[2026-02-08]** Fixing accessibility issues

@@ -2723,3 +2723,5 @@ s
 - **[2025-05-29]** Prototyping new UI components
 - **[2026-02-09]** Security audit and fixes
 - **[2025-05-29]** Prototyping new UI components
+- **[2026-02-09]** Adding internationalization support
+- **[2025-05-29]** Adding internationalization support

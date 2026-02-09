@@ -2663,3 +2663,5 @@ s
 - **[2025-05-29]** Reviewed and merged pull requests
 - **[2025-05-29]** Adding internationalization support
 - **[2026-02-09]** Setting up development environment
+- **[2026-02-09]** Working on database migration scripts
+- **[2025-05-29]** Optimizing build pipeline

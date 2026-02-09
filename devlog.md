@@ -2727,3 +2727,5 @@ s
 - **[2025-05-29]** Adding internationalization support
 - **[2025-05-29]** Added new feature module
 - **[2026-02-09]** Fixed reported bug in data processing
+- **[2026-02-09]** Cleaned up project structure
+- **[2025-05-29]** Cleaned up project structure

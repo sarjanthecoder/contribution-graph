@@ -2721,3 +2721,5 @@ s
 - **[2026-02-09]** Prototyping new UI components
 - **[2026-02-09]** Improved error handling across modules
 - **[2025-05-29]** Prototyping new UI components
+- **[2026-02-09]** Security audit and fixes
+- **[2025-05-29]** Prototyping new UI components

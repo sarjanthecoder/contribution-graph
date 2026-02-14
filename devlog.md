@@ -10394,3 +10394,4 @@ ailures
 - **[2026-02-13]** Adding internationalization support
 - **[2026-02-13]** Fixed reported bug in data processing
 - **[2026-02-13]** Adding internationalization support
+- **[2026-02-14]** Security audit and fixes

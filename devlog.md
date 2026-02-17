@@ -3018,3 +3018,5 @@ re
 - **[2026-02-17]** Fixed reported bug in data processing
 - **[2025-06-03]** Cleaned up project structure
 - **[2026-02-17]** Reviewed and merged pull requests
+- **[2025-06-03]** Added documentation for new APIs
+- **[2026-02-17]** Updated test suite with new cases

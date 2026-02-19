@@ -3074,3 +3074,5 @@ re
 - **[2025-06-04]** Performance tuning and profiling
 - **[2026-02-19]** Working on database migration scripts
 - **[2025-06-04]** Working on database migration scripts
+- **[2026-02-19]** Fixing accessibility issues
+- **[2025-06-04]** Security audit and fixes

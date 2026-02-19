@@ -10528,3 +10528,4 @@ ailures
 - **[2026-02-19]** Fixed reported bug in data processing
 - **[2026-02-19]** Security audit and fixes
 - **[2026-02-19]** Added new feature module
+- **[2026-02-19]** Added documentation for new APIs

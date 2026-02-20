@@ -3175,3 +3175,4 @@ ts
 - **[2026-02-20]** Adding internationalization support
 - **[2026-02-20]** Added documentation for new APIs
 - **[2025-06-08]** Optimizing build pipeline
+- **[2025-06-08]** Refactored legacy code section

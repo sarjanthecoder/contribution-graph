@@ -3151,3 +3151,5 @@ ts
 - **[2025-06-07]** Fixing accessibility issues
 - **[2025-06-07]** Performance tuning and profiling
 - **[2026-02-19]** Added documentation for new APIs
+- **[2026-02-20]** Adding internationalization support
+- **[2025-06-08]** Security audit and fixes

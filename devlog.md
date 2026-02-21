@@ -10587,3 +10587,4 @@ ailures
 - **[2026-02-20]** Adding internationalization support
 - **[2026-02-20]** Fixing accessibility issues
 - **[2026-02-20]** Setting up development environment
+- **[2026-02-21]** Security audit and fixes

@@ -3445,3 +3445,5 @@ w cases
 - **[2026-02-26]** Code review and feedback session
 - **[2026-02-26]** Prototyping new UI components
 - **[2025-06-14]** Cleaned up project structure
+- **[2026-02-26]** Debugging intermittent test failures
+- **[2025-06-14]** Fixing accessibility issues

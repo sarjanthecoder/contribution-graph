@@ -10733,3 +10733,4 @@ ailures
 - **[2026-02-26]** Added documentation for new APIs
 - **[2026-02-26]** Updated test suite with new cases
 - **[2026-02-26]** Reviewed and merged pull requests
+- **[2026-02-26]** Adding internationalization support

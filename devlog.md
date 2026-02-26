@@ -3390,3 +3390,5 @@ ts
 - **[2026-02-26]** Added documentation for new APIs
 - **[2026-02-26]** Reviewed and merged pull requests
 - **[2025-06-13]** Adding internationalization support
+- **[2026-02-26]** Improved error handling across modules
+- **[2025-06-13]** Cleaned up project structure

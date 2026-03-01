@@ -3563,3 +3563,5 @@ ilures
 - **[2025-06-18]** Setting up development environment
 - **[2026-03-01]** Improved error handling across modules
 - **[2025-06-18]** Setting up development environment
+- **[2026-03-01]** Security audit and fixes
+- **[2025-06-18]** Added documentation for new APIs

@@ -3740,3 +3740,5 @@ ilures
 - **[2025-06-20]** Added documentation for new APIs
 - **[2026-03-03]** Added new feature module
 ession
+- **[2026-03-03]** Fixed reported bug in data processing
+- **[2025-06-20]** Reviewed and merged pull requests

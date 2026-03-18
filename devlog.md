@@ -11279,3 +11279,4 @@ ailures
 - **[2026-03-18]** Reviewed and merged pull requests
 - **[2026-03-18]** Adding internationalization support
 - **[2026-03-18]** Reviewed and merged pull requests
+- **[2026-03-18]** Added documentation for new APIs

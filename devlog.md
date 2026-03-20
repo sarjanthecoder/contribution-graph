@@ -4467,3 +4467,5 @@ zation
 - **[2025-07-05]** Cleaned up project structure
 - **[2026-03-19]** Adding internationalization support
 - **[2025-07-05]** Performance tuning and profiling
+- **[2026-03-20]** Cleaned up project structure
+- **[2025-07-05]** Fixing accessibility issues

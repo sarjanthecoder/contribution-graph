@@ -4724,3 +4724,5 @@ zation
 - **[2025-07-08]** Fixed reported bug in data processing
 - **[2025-07-08]** Fixed reported bug in data processing
 - **[2026-03-23]** Working on database migration scripts
+- **[2026-03-23]** Fixing accessibility issues
+- **[2025-07-08]** Cleaned up project structure

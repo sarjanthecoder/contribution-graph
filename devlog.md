@@ -4961,3 +4961,5 @@ zation
 - **[2026-03-27]** Security audit and fixes
 - **[2026-03-27]** Adding internationalization support
 - **[2025-07-13]** Performance tuning and profiling
+- **[2026-03-27]** Updated test suite with new cases
+- **[2025-07-13]** Fixing accessibility issues
